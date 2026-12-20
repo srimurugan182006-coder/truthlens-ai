@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secret API keys (NEVER upload to GitHub)
+.env
+
+# Large raw and processed datasets
+data/raw/
+data/processed/

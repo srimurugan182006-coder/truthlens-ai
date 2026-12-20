@@ -1,0 +1,5 @@
+Raw rows: 72134
+Initial nulls: {'Unnamed: 0': 0, 'title': 558, 'text': 39, 'label': 0}
+Cleaned rows: 63673
+Label counts (0=Fake, 1=Real): {0: 34789, 1: 28884}
+Saved processed dataset to: D:\truthlens_ai\data\processed\welfake_clean.csv

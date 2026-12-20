@@ -1,0 +1,17 @@
+Dataset rows used: 63673
+Train size: 50938 | Test size: 12735
+Test Accuracy: 0.9578
+
+Confusion Matrix [rows=Actual 0/1, cols=Predicted 0/1]:
+[[6681  277]
+ [ 260 5517]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Fake (0)       0.96      0.96      0.96      6958
+    Real (1)       0.95      0.95      0.95      5777
+
+    accuracy                           0.96     12735
+   macro avg       0.96      0.96      0.96     12735
+weighted avg       0.96      0.96      0.96     12735

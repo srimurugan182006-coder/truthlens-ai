@@ -1,0 +1,8 @@
+streamlit
+scikit-learn
+pandas
+joblib
+pypdf
+google-genai
+python-dotenv
+fastapi
